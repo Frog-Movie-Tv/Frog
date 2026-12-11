@@ -13,6 +13,17 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) an
 
 In progress.
 
+## [2.0.1] — Tree Frog — 2026-12-11
+
+<!-- Drafted from the commit messages so the release is not blocked.
+     Rewrite it in Frog's voice before merging: say what a person can now
+     do, not what changed in the code. -->
+
+### Changes
+
+- Production is open on 2.0
+- Production is open on 2.0
+
 ## [2.0.0] — Tree Frog — 2026-12-11
 
 CouchFrog 2.0. Open to everyone, with a new name, cleaner lists and a calmer
@@ -1653,6 +1664,7 @@ The first release.
 - Person pages that highlight what you have already seen.
 - Runs as a single container, or directly with one script.
 
+[2.0.1]: https://github.com/Frog-Movie-Tv/Frog/releases/tag/v2.0.1
 [2.0.0]: https://github.com/Frog-Movie-Tv/Frog/releases/tag/v2.0.0
 [1.11.1]: https://github.com/Frog-Movie-Tv/Frog/releases/tag/v1.11.1
 [1.11.0]: https://github.com/Frog-Movie-Tv/Frog/releases/tag/v1.11.0
