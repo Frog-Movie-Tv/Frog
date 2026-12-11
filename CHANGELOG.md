@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.1](https://github.com/Frog-Movie-Tv/CouchFrog/compare/v2.0.0...v2.0.1) (2026-12-11)
+
+
+### Documentation
+
+* **roadmap:** production is open on 2.0 ([c2ac57e](https://github.com/Frog-Movie-Tv/CouchFrog/commit/c2ac57e21ac6454bb4446b0558295f6f009154cf))
+* **roadmap:** production is open on 2.0 ([1ec6a9d](https://github.com/Frog-Movie-Tv/CouchFrog/commit/1ec6a9d584703a458ec7e29d7aa40dedc8824ef8))
+
 ## [2.0.0](https://github.com/Frog-Movie-Tv/CouchFrog/compare/v1.11.1...v2.0.0) (2026-12-11)
 
 
